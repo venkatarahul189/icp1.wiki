@@ -1,4 +1,4 @@
-### Video Link:-
+### Video Link:-https://youtu.be/P3Sng2cg9Fg
 ### Question-1
 *  Here first i imported the MultinomialNB and after that i given the command of twenty train.
 * Here the multinomialnb is used to word count for the text classifications and then i make the vectorizer to use bigarm.
