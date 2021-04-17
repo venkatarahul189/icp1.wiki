@@ -1,4 +1,4 @@
-### Video explanation Link:-
+### Video explanation Link:-https://youtu.be/DTMLJT966rU
 ### (Q1)- Follow the instruction below and then report how the performance changed.(apply all at once)
 * Here first i imported all the libraries like this as given.
 ```
@@ -43,6 +43,7 @@ model.add(Dense(512, activation='relu', kernel_constraint=maxnorm(3)))
 model.add(Dropout(0.2))
 model.add(Dense(num_classes, activation='softmax'))
 ```
+* And the accuracy of the source code you have given is 70.76 and after the performance i got 80.46, So here the performance is changed.
 ### (Q3)- Visualize Loss and Accuracy using the history object
 * Here in the first i imported all the libraries.
 * And then i visualize the loss and accuracy by using the history object like this as shown.
@@ -55,4 +56,8 @@ plt.xlabel('Epoch')
 plt.legend(['Train', 'Test'], loc='upper left')
 plt.show()
 ```
-Learnings:-
+### Learnings:-
+* In this lesson i learned about the image classification with CNN like how to train and evalute the model.
+
+### Remarks:-
+* Every thing looks good.
