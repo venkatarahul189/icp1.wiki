@@ -22,6 +22,19 @@
 
 ![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/7.PNG)
 ### Q2.Apply GridSearchCV on the source code provided in the class
+* First i imported all the libraries as the before and the i took the same date of sentiment.
+* And next i applied the gridsearchcv from the source code provided
+
+![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/2.1.PNG)
+
+![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/2.2.PNG)
+* And here i created a model.
+
+![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/2.3.PNG)
+* And finally i got a output of the loss and accuracy.
+
+![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/2.4.PNG)
+
 ### Q3.Apply the code on spam data set available in the source code (text classification on the spam.csvdata set)
 * Here the same as the first code first i import all the libraries and then i used the spam data 
 
@@ -33,7 +46,6 @@
 
 ![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/3.3.PNG)
 * This is the final output i have got the loss and accuracy by using one epoch
-
 ![](https://github.com/venkatarahul189/Python-deep-learning/blob/main/WIKIimages/3.3.PNG)
 ### Learnings:-
 * In this lesson i learned about the ANN's and recurrent neural networks (RNN) as you told in the class 
