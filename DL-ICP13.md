@@ -1,4 +1,4 @@
-Video explanation:-
+Video explanation:-https://youtu.be/WaPl8dXhLdg
 ### Lesson Overview:
 * In this lesson, we are going to discuss types and applications of Autoencoder.
 ### Use Case Description:
